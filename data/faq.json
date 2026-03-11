@@ -1,0 +1,84 @@
+{
+  "enabled": false,
+  "faqs": [
+    {
+      "id": 1,
+      "category": "general",
+      "question": "What is Task Circuit?",
+      "answer": "Task Circuit is a comprehensive aquaculture management platform designed to help fish farms streamline operations, track harvests, manage feeding schedules, monitor water quality, and optimize overall productivity."
+    },
+    {
+      "id": 2,
+      "category": "general",
+      "question": "Who is Task Circuit for?",
+      "answer": "Task Circuit is designed for aquaculture businesses of all sizes, from small family-owned fish farms to large commercial operations with multiple locations."
+    },
+    {
+      "id": 3,
+      "category": "features",
+      "question": "What features are included in Task Circuit?",
+      "answer": "Our platform includes pond management, feeding schedules, harvest tracking, health monitoring, team collaboration, reports & analytics, mobile app access, and much more."
+    },
+    {
+      "id": 4,
+      "category": "features",
+      "question": "Can I access Task Circuit on my mobile device?",
+      "answer": "Yes! Task Circuit has native mobile apps for both iOS and Android, allowing you and your team to manage operations from anywhere."
+    },
+    {
+      "id": 5,
+      "category": "pricing",
+      "question": "Is there a free trial available?",
+      "answer": "Yes, we offer a 14-day free trial with full access to all features. No credit card required to start your trial."
+    },
+    {
+      "id": 6,
+      "category": "pricing",
+      "question": "Can I upgrade or downgrade my plan anytime?",
+      "answer": "Absolutely! You can upgrade or downgrade your plan at any time. Changes take effect at the start of your next billing cycle."
+    },
+    {
+      "id": 7,
+      "category": "support",
+      "question": "What kind of support do you offer?",
+      "answer": "We offer email support for all plans, priority support for Professional plans, and 24/7 phone support with a dedicated account manager for Enterprise customers."
+    },
+    {
+      "id": 8,
+      "category": "support",
+      "question": "Do you provide training for new users?",
+      "answer": "Yes, we provide comprehensive onboarding and training sessions for all customers. Enterprise customers receive personalized training programs for their entire team."
+    },
+    {
+      "id": 9,
+      "category": "technical",
+      "question": "Does Task Circuit integrate with other systems?",
+      "answer": "Yes, we offer API access for Professional and Enterprise plans, allowing integration with your existing systems, IoT devices, and third-party tools."
+    },
+    {
+      "id": 10,
+      "category": "technical",
+      "question": "Is my data secure with Task Circuit?",
+      "answer": "Absolutely. We use industry-standard encryption, secure data centers, and follow strict security protocols. We are GDPR compliant and conduct regular security audits."
+    },
+    {
+      "id": 11,
+      "category": "technical",
+      "question": "Can Task Circuit work offline?",
+      "answer": "Yes, our mobile app supports offline mode. Data entered offline will automatically sync when you reconnect to the internet."
+    },
+    {
+      "id": 12,
+      "category": "technical",
+      "question": "What happens to my data if I cancel my subscription?",
+      "answer": "You can export all your data before canceling. We retain your data for 90 days after cancellation, giving you time to reactivate if needed."
+    }
+  ],
+  "categories": [
+    { "id": "general", "label": "General" },
+    { "id": "features", "label": "Features" },
+    { "id": "pricing", "label": "Pricing" },
+    { "id": "support", "label": "Support" },
+    { "id": "technical", "label": "Technical" }
+  ]
+}

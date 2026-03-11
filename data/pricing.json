@@ -1,0 +1,80 @@
+{
+  "enabled": false,
+  "currency": "INR",
+  "currencySymbol": "₹",
+  "plans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "description": "Perfect for small farms",
+      "price": 2999,
+      "billingPeriod": "month",
+      "featured": false,
+      "features": [
+        { "text": "Up to 10 ponds", "included": true },
+        { "text": "Basic analytics", "included": true },
+        { "text": "Feeding schedules", "included": true },
+        { "text": "Mobile app access", "included": true },
+        { "text": "Email support", "included": true },
+        { "text": "Advanced reports", "included": false },
+        { "text": "API access", "included": false }
+      ],
+      "cta": {
+        "text": "Get Started",
+        "link": "#contact",
+        "style": "outline"
+      }
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "description": "For growing operations",
+      "price": 7999,
+      "billingPeriod": "month",
+      "featured": true,
+      "popularBadge": "Most Popular",
+      "features": [
+        { "text": "Up to 50 ponds", "included": true },
+        { "text": "Advanced analytics", "included": true },
+        { "text": "All feeding features", "included": true },
+        { "text": "Mobile app access", "included": true },
+        { "text": "Priority support", "included": true },
+        { "text": "Custom reports", "included": true },
+        { "text": "API access", "included": true }
+      ],
+      "cta": {
+        "text": "Get Started",
+        "link": "#contact",
+        "style": "primary"
+      }
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "description": "For large operations",
+      "price": "Custom",
+      "billingPeriod": null,
+      "featured": false,
+      "features": [
+        { "text": "Unlimited ponds", "included": true },
+        { "text": "Enterprise analytics", "included": true },
+        { "text": "All features included", "included": true },
+        { "text": "Multi-location support", "included": true },
+        { "text": "24/7 phone support", "included": true },
+        { "text": "Custom integrations", "included": true },
+        { "text": "Dedicated manager", "included": true }
+      ],
+      "cta": {
+        "text": "Contact Sales",
+        "link": "#contact",
+        "style": "outline"
+      }
+    }
+  ],
+  "discounts": {
+    "annual": {
+      "percentage": 20,
+      "label": "Save 20% with annual billing"
+    }
+  }
+}

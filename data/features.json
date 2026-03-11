@@ -1,0 +1,53 @@
+{
+  "enabled": true,
+  "features": [
+    {
+      "id": "ai-predictions",
+      "title": "AI-Powered Predictions",
+      "description": "Advanced machine learning algorithms predict mortality rates, disease outbreaks, and optimal harvest times with up to 95% accuracy.",
+      "icon": "bi-robot",
+      "iconColor": "primary",
+      "bgClass": "bg-primary-soft"
+    },
+    {
+      "id": "smart-feed-optimization",
+      "title": "Smart Feed Optimization",
+      "description": "AI analyzes growth patterns, water conditions, and fish behavior to optimize feeding schedules and reduce feed costs by up to 20%.",
+      "icon": "bi-cpu",
+      "iconColor": "success",
+      "bgClass": "bg-success-soft"
+    },
+    {
+      "id": "real-time-monitoring",
+      "title": "Real-time IoT Monitoring",
+      "description": "Monitor water quality, oxygen levels, pH, and temperature in real-time with smart sensors and instant AI-powered alerts.",
+      "icon": "bi-activity",
+      "iconColor": "warning",
+      "bgClass": "bg-warning-soft"
+    },
+    {
+      "id": "disease-detection",
+      "title": "AI Disease Detection",
+      "description": "Early disease detection using computer vision and pattern recognition. Get alerts before outbreaks spread.",
+      "icon": "bi-shield-check",
+      "iconColor": "danger",
+      "bgClass": "bg-danger-soft"
+    },
+    {
+      "id": "growth-forecasting",
+      "title": "Growth Forecasting",
+      "description": "AI-powered growth models predict fish size, weight, and harvest readiness. Plan your operations with confidence.",
+      "icon": "bi-graph-up-arrow",
+      "iconColor": "info",
+      "bgClass": "bg-info-soft"
+    },
+    {
+      "id": "smart-automation",
+      "title": "Intelligent Automation",
+      "description": "Automate aerators, feeders, and alerts based on AI recommendations. Reduce manual work and human errors.",
+      "icon": "bi-gear-wide-connected",
+      "iconColor": "purple",
+      "bgClass": "bg-purple-soft"
+    }
+  ]
+}

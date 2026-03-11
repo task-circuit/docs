@@ -1,0 +1,65 @@
+{
+  "enabled": false,
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Rajesh Kumar",
+      "role": "Farm Manager",
+      "company": "Andhra Aqua Farms",
+      "location": "Andhra Pradesh, India",
+      "avatar": "https://i.pravatar.cc/50?img=11",
+      "rating": 5,
+      "quote": "Task Circuit has transformed how we manage our 25-pond operation. The feeding scheduler alone has saved us 20% on feed costs."
+    },
+    {
+      "id": 2,
+      "name": "Priya Sharma",
+      "role": "Operations Director",
+      "company": "Karnataka Fish Farms",
+      "location": "Karnataka, India",
+      "avatar": "https://i.pravatar.cc/50?img=5",
+      "rating": 5,
+      "quote": "The real-time monitoring and alerts have been a game-changer. We've prevented multiple potential losses thanks to early warnings."
+    },
+    {
+      "id": 3,
+      "name": "Suresh Reddy",
+      "role": "Owner",
+      "company": "Telangana Aquaculture",
+      "location": "Telangana, India",
+      "avatar": "https://i.pravatar.cc/50?img=8",
+      "rating": 4.5,
+      "quote": "Excellent platform with great support. The team helped us migrate all our historical data and trained our staff within a week."
+    },
+    {
+      "id": 4,
+      "name": "Mohammed Irfan",
+      "role": "Technical Lead",
+      "company": "Tamil Nadu Fisheries",
+      "location": "Tamil Nadu, India",
+      "avatar": "https://i.pravatar.cc/50?img=12",
+      "rating": 5,
+      "quote": "The mobile app is incredibly useful for our field workers. They can log data directly from the ponds without any connectivity issues."
+    },
+    {
+      "id": 5,
+      "name": "Lakshmi Narayanan",
+      "role": "Farm Owner",
+      "company": "Kerala Marine Farms",
+      "location": "Kerala, India",
+      "avatar": "https://i.pravatar.cc/50?img=9",
+      "rating": 5,
+      "quote": "We've increased our harvest yields by 35% since implementing Task Circuit. The data insights are incredibly valuable."
+    },
+    {
+      "id": 6,
+      "name": "Vikram Singh",
+      "role": "Operations Manager",
+      "company": "Gujarat Aqua",
+      "location": "Gujarat, India",
+      "avatar": "https://i.pravatar.cc/50?img=15",
+      "rating": 4.5,
+      "quote": "The inventory and feed management features have streamlined our operations significantly. Highly recommended for any fish farm."
+    }
+  ]
+}

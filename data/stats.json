@@ -1,0 +1,33 @@
+{
+  "enabled": false,
+  "stats": [
+    {
+      "id": "active-farms",
+      "value": 500,
+      "suffix": "+",
+      "label": "Active Farms",
+      "icon": "bi-building"
+    },
+    {
+      "id": "ponds-managed",
+      "value": 10000,
+      "suffix": "+",
+      "label": "Ponds Managed",
+      "icon": "bi-water"
+    },
+    {
+      "id": "states",
+      "value": 15,
+      "suffix": "+",
+      "label": "States in India",
+      "icon": "bi-geo-alt"
+    },
+    {
+      "id": "uptime",
+      "value": 99,
+      "suffix": "%",
+      "label": "Uptime",
+      "icon": "bi-check-circle"
+    }
+  ]
+}

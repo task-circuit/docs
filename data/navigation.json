@@ -1,0 +1,60 @@
+{
+  "navigation": {
+    "main": [
+      { "id": "home", "label": "Home", "href": "#home", "enabled": true },
+      { "id": "features", "label": "Features", "href": "#features", "enabled": true },
+      { "id": "services", "label": "Services", "href": "#services", "enabled": true },
+      { "id": "about", "label": "About", "href": "#about", "enabled": true },
+      { "id": "pricing", "label": "Pricing", "href": "#pricing", "enabled": false },
+      { "id": "contact", "label": "Contact", "href": "#contact", "enabled": true }
+    ],
+    "cta": {
+      "label": "Get Started",
+      "href": "#contact",
+      "enabled": true
+    }
+  },
+  "footer": {
+    "enabled": true,
+    "product": {
+      "title": "Product",
+      "links": [
+        { "label": "Features", "href": "#features" },
+        { "label": "Pricing", "href": "#pricing" },
+        { "label": "API Docs", "href": "#" },
+        { "label": "Integrations", "href": "#" },
+        { "label": "Updates", "href": "#" }
+      ]
+    },
+    "company": {
+      "title": "Company",
+      "links": [
+        { "label": "About Us", "href": "#about" },
+        { "label": "Careers", "href": "#" },
+        { "label": "Blog", "href": "#" },
+        { "label": "Press", "href": "#" },
+        { "label": "Partners", "href": "#" }
+      ]
+    },
+    "resources": {
+      "title": "Resources",
+      "links": [
+        { "label": "Documentation", "href": "#" },
+        { "label": "Help Center", "href": "#" },
+        { "label": "Community", "href": "#" },
+        { "label": "Webinars", "href": "#" },
+        { "label": "Case Studies", "href": "#" }
+      ]
+    },
+    "legal": {
+      "title": "Legal",
+      "links": [
+        { "label": "Privacy Policy", "href": "#" },
+        { "label": "Terms of Service", "href": "#" },
+        { "label": "Cookie Policy", "href": "#" },
+        { "label": "GDPR", "href": "#" },
+        { "label": "Security", "href": "#" }
+      ]
+    }
+  }
+}

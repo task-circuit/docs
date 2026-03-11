@@ -1,0 +1,47 @@
+{
+  "enabled": true,
+  "services": [
+    {
+      "id": "ai-consulting",
+      "title": "AI Implementation & Consulting",
+      "description": "Expert guidance on implementing AI solutions tailored to your farm's specific needs and challenges.",
+      "icon": "bi-lightbulb",
+      "iconColor": "primary"
+    },
+    {
+      "id": "ml-models",
+      "title": "Custom ML Model Development",
+      "description": "Build custom machine learning models trained on your farm's data for highly accurate predictions.",
+      "icon": "bi-braces",
+      "iconColor": "success"
+    },
+    {
+      "id": "iot-integration",
+      "title": "IoT & Sensor Integration",
+      "description": "Seamless integration of smart sensors and IoT devices with our AI-powered analytics platform.",
+      "icon": "bi-hdd-network",
+      "iconColor": "warning"
+    },
+    {
+      "id": "data-analytics",
+      "title": "Advanced Data Analytics",
+      "description": "Deep insights from your farm data using AI-powered analytics, visualizations, and reporting.",
+      "icon": "bi-bar-chart-line",
+      "iconColor": "info"
+    },
+    {
+      "id": "automation",
+      "title": "Smart Automation Solutions",
+      "description": "Automate critical operations like feeding, aeration, and alerts using AI-driven decision making.",
+      "icon": "bi-gear-wide-connected",
+      "iconColor": "purple"
+    },
+    {
+      "id": "support-247",
+      "title": "24/7 Technical Support",
+      "description": "Round-the-clock technical support to ensure your AI systems and operations run smoothly.",
+      "icon": "bi-headset",
+      "iconColor": "danger"
+    }
+  ]
+}

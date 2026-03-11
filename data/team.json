@@ -1,0 +1,28 @@
+{
+  "enabled": true,
+  "team": [
+    {
+      "id": 1,
+      "name": "Srijan Chandrakar",
+      "role": "Co-Founder & CEO",
+      "bio": "Visionary entrepreneur leading business strategy, marketing, and partnerships. Passionate about transforming aquaculture in India.",
+      "avatar": "https://i.pravatar.cc/200?img=68",
+      "social": {
+        "linkedin": "#",
+        "twitter": "#"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Yashvanth Devaraju",
+      "role": "Co-Founder & CTO",
+      "bio": "Full-stack developer and technical architect. Building innovative solutions for modern aquaculture management.",
+      "avatar": "https://i.pravatar.cc/200?img=12",
+      "social": {
+        "linkedin": "#",
+        "twitter": "#",
+        "github": "#"
+      }
+    }
+  ]
+}

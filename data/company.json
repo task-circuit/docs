@@ -1,0 +1,77 @@
+{
+  "name": "Task Circuit",
+  "tagline": "Intelligent Aquaculture Management",
+  "description": "Task Circuit is a comprehensive aquaculture management platform that streamlines farm operations, tracks harvests, manages feeding schedules, and optimizes your fish farming business.",
+  "logo": {
+    "icon": "bi-water",
+    "text": "Task Circuit"
+  },
+  "founders": [
+    {
+      "name": "Srijan Chandrakar",
+      "role": "Co-Founder & CEO",
+      "responsibility": "Marketing, Business Strategy & Operations"
+    },
+    {
+      "name": "Yashvanth Devaraju",
+      "role": "Co-Founder & CTO",
+      "responsibility": "Development & Technical Architecture"
+    }
+  ],
+  "contact": {
+    "address": {
+      "enabled": false,
+      "street": "",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "zip": "",
+      "country": "India"
+    },
+    "email": {
+      "enabled": true,
+      "general": "info@taskcircuit.com",
+      "support": "support@taskcircuit.com"
+    },
+    "phone": {
+      "enabled": false,
+      "main": "+91 86185 xxxxx",
+      "hours": "Mon - Sat, 9am - 6pm IST"
+    },
+    "whatsapp": {
+      "enabled": false,
+      "number": "+91 86185 xxxxx"
+    }
+  },
+  "social": {
+    "facebook": "https://facebook.com/taskcircuit",
+    "twitter": "https://twitter.com/taskcircuit",
+    "linkedin": "https://linkedin.com/company/taskcircuit",
+    "instagram": "https://instagram.com/taskcircuit",
+    "youtube": "https://youtube.com/taskcircuit"
+  },
+  "about": {
+    "enabled": true,
+    "vision": {
+      "title": "Our Vision",
+      "icon": "bi-lightbulb",
+      "description": "To become India's leading aquaculture management platform, enabling sustainable fish farming practices across the nation."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "icon": "bi-bullseye",
+      "description": "Empowering Indian aquaculture businesses with intelligent tools that increase productivity, reduce costs, and promote sustainability."
+    },
+    "values": {
+      "title": "Our Values",
+      "icon": "bi-heart",
+      "description": "Innovation, sustainability, customer success, and integrity drive everything we do at Task Circuit."
+    }
+  },
+  "founded": 2024,
+  "country": "India",
+  "currency": {
+    "code": "INR",
+    "symbol": "₹"
+  },
+  "copyright": "© 2026 Task Circuit. All rights reserved."
+}

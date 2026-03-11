@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "enabled": true,
+    "badge": {
+      "emoji": "🤖",
+      "text": "AI-Powered Aquaculture Platform"
+    },
+    "headline": {
+      "prefix": "Transform Your",
+      "highlight": "Aquaculture",
+      "suffix": "with AI"
+    },
+    "description": "Task Circuit is an AI-powered aquaculture management platform that uses Machine Learning to predict outcomes, optimize operations, and maximize your farm's productivity.",
+    "cta": {
+      "primary": {
+        "text": "Explore AI Features",
+        "href": "#features",
+        "icon": "bi-robot"
+      },
+      "secondary": {
+        "text": "Contact Us",
+        "href": "#contact",
+        "icon": "bi-telephone"
+      }
+    },
+    "socialProof": {
+      "enabled": false,
+      "rating": 4.5,
+      "text": "Trusted by farms across India",
+      "avatars": [
+        "https://i.pravatar.cc/40?img=1",
+        "https://i.pravatar.cc/40?img=2",
+        "https://i.pravatar.cc/40?img=3",
+        "https://i.pravatar.cc/40?img=4"
+      ]
+    },
+    "image": {
+      "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop",
+      "alt": "AI Technology Dashboard"
+    },
+    "floatingCards": {
+      "enabled": true,
+      "cards": [
+        {
+          "icon": "bi-robot",
+          "iconColor": "success",
+          "text": "AI Predictions: 95%",
+          "position": "card-1"
+        },
+        {
+          "icon": "bi-cpu",
+          "iconColor": "primary",
+          "text": "Smart Feed Optimization",
+          "position": "card-2"
+        },
+        {
+          "icon": "bi-shield-check",
+          "iconColor": "warning",
+          "text": "Disease Detection AI",
+          "position": "card-3"
+        }
+      ]
+    }
+  },
+  "cta": {
+    "enabled": true,
+    "headline": "Ready to Transform Your Farm with AI?",
+    "description": "Harness the power of Artificial Intelligence and Machine Learning for smarter aquaculture.",
+    "button": {
+      "text": "Get Started Free",
+      "href": "#contact"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "site": {
+    "name": "Task Circuit",
+    "tagline": "Intelligent Aquaculture Management",
+    "language": "en",
+    "country": "India",
+    "currency": {
+      "code": "INR",
+      "symbol": "₹"
+    },
+    "timezone": "Asia/Kolkata"
+  },
+  "sections": {
+    "hero": {
+      "enabled": true,
+      "showFloatingCards": true,
+      "showSocialProof": false
+    },
+    "stats": {
+      "enabled": false,
+      "animateCounters": true
+    },
+    "features": {
+      "enabled": true
+    },
+    "services": {
+      "enabled": true
+    },
+    "about": {
+      "enabled": true,
+      "showVision": true,
+      "showMission": true,
+      "showValues": true
+    },
+    "team": {
+      "enabled": true
+    },
+    "pricing": {
+      "enabled": false,
+      "showAnnualDiscount": true
+    },
+    "testimonials": {
+      "enabled": false
+    },
+    "faq": {
+      "enabled": false
+    },
+    "cta": {
+      "enabled": true
+    },
+    "contact": {
+      "enabled": true,
+      "showForm": true,
+      "showMap": false
+    },
+    "footer": {
+      "enabled": true,
+      "showSocialLinks": true,
+      "showNewsletter": false
+    }
+  },
+  "meta": {
+    "title": "Task Circuit - Intelligent Aquaculture Management Platform",
+    "description": "Transform your fish farming operations with Task Circuit. Comprehensive aquaculture management platform for pond management, feeding schedules, harvest tracking, and more.",
+    "keywords": "aquaculture, fish farming, pond management, harvest tracking, feed management, aquaculture software, India",
+    "author": "Task Circuit",
+    "ogImage": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&h=630&fit=crop"
+  },
+  "analytics": {
+    "googleAnalytics": {
+      "enabled": false,
+      "trackingId": ""
+    },
+    "facebookPixel": {
+      "enabled": false,
+      "pixelId": ""
+    }
+  },
+  "integrations": {
+    "whatsapp": {
+      "enabled": false,
+      "number": "",
+      "message": "Hi, I'm interested in Task Circuit!"
+    },
+    "chatWidget": {
+      "enabled": false,
+      "provider": "",
+      "widgetId": ""
+    }
+  }
+}
